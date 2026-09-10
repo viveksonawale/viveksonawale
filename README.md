@@ -11,9 +11,7 @@ If something needs to be built properly and maintained long-term, I take ownersh
 ---
 
 I’ve worked on multiple projects, but my current focus is on:
-- **[FileCon](https://file-con.vercel.app/)** — a simple and secure file-handling platform  
-
-- **[ResuStack AI](https://resustack-ai.vercel.app/)** — a product designed to help users improve their resumes  
+- **[webnoia A Web Dev Agency]** 
 
 ---
 
